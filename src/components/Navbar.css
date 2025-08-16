@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /* background-color: black;/ */
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 20px;
+}
+li{
+    display:inline-block;
+    color: rgb(0, 0, 0);
+    padding: 15px;
+    font-size: small;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+li:hover{
+    color: rgb(90, 146, 248);
+}
+
